@@ -193,7 +193,7 @@
         e.stopPropagation();
         downloadBtn.click(); 
         
-        const shareText = `We are so excited to exhibit at #lubricantexponorthamerica 2027 - taking place March 9 - 10 \n\nRegister for free here: https://register.visitcloud.com/survey/3dkj7ikw2zeed?actioncode=000096DOC \n\nJoin us at the George R. Brown Convention Center - Houston, TX\n\nSee you there!`;
+        const shareText = `We are so excited to exhibit at #lubricantexpo 2026 - taking place September 15 - 17 \n\nRegister for free here: https://lubricantexpo.com/ \n\nJoin us at Messe Düsseldorf - Düsseldorf, Germany\n\nSee you there!`;
         
         navigator.clipboard.writeText(shareText).then(() => {
             customModal.classList.add('active');
@@ -211,8 +211,8 @@
         e.stopPropagation();
         downloadBtn.click(); 
         
-        const emailBody = `We are so excited to exhibit at #lubricantexponorthamerica 2027 - taking place March 9 - 10 \n\nRegister for free here: https://register.visitcloud.com/survey/3dkj7ikw2zeed?actioncode=000096DOC \n\nJoin us at the George R. Brown Convention Center - Houston, TX\n\nSee you there!`;
-        window.location.href = `mailto:?subject=We are exhibiting at Lubricant Expo North America 2027!&body=${encodeURIComponent(emailBody)}`; 
+        const emailBody = `We are so excited to exhibit at #lubricantexpo 2026 - taking place September 15 - 17 \n\nRegister for free here: https://lubricantexpo.com/ \n\nJoin us at Messe Düsseldorf - Düsseldorf, Germany\n\nSee you there!`;
+        window.location.href = `mailto:?subject=We are exhibiting at Lubricant Expo 2026!&body=${encodeURIComponent(emailBody)}`; 
     };
     
     resetBtn.onclick = (e) => { e.stopPropagation(); location.reload(); };
