@@ -37,7 +37,7 @@
     --glass-border: rgba(255, 255, 255, 0.1);
     --text-main: #ffffff;
     --text-muted: rgba(255, 255, 255, 0.6);
-    --accent-gradient: linear-gradient(135deg, #700907 0%, #C5111A 100%);
+    --accent-gradient: linear-gradient(135deg, #023149 0%, #689ABB 100%);
     --linkedin-color: #0077b5;
 }
 
@@ -82,7 +82,7 @@ body {
 .blob-1 {
     width: 50vw;
     height: 50vw;
-    background: #700907;
+    background: var(--primary);
     top: -10%;
     right: -10%;
 }
@@ -449,12 +449,12 @@ input[type="range"]::-webkit-slider-thumb {
 .btn-primary {
     background: var(--accent-gradient);
     color: #ffffff;
-    box-shadow: 0 4px 12px rgba(112, 9, 7, 0.3);
+    box-shadow: 0 4px 12px rgba(2, 49, 73, 0.3);
 }
 
 .btn-primary:not(:disabled):hover {
     transform: translateY(-1px);
-    box-shadow: 0 6px 20px rgba(197, 17, 26, 0.4);
+    box-shadow: 0 6px 20px rgba(104, 154, 187, 0.4);
 }
 
 .share-group {
